@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video src="multimedia/Particle_Wave_4K_Motion_Background_Loop.mp4" autoplay loop muted></video>
+  <div class="container">
+    <h1>login</h1>
+    <form action="">
+      <div class="input-container">
+        <input type="text" id="username" name="username" placeholder="username" class="input">
+        <svg class="bi" width="32" height="32" fill="currentColor" viewBox="0 0 16 16">
+          <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>
+          <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1z"/>
+        </svg>
+      </div><br>
+      <div class="input-container">
+        <input type="password" id="password" name="password" placeholder="password" class="input">
+        <div class="password-icon">
+            <i data-feather="eye"></i>
+            <i data-feather="eye-off"></i>
+        </div>
+        <svg class="bi" width="32" height="32" fill="currentColor" viewBox="0 0 16 16">
+          <path d="M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2zm3 6V3a3 3 0 0 0-6 0v4a3 3 0 0 0 6 0zM8 9a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/>
+          <path d="M5 11.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5z"/>
+        </svg>
+      </div><br>
+      <div>
+        <input type="checkbox" id="remember" name="remember">
+        <label for="remember" class="label">se rappeler de moi</label>
+        <a href="#" id="forgot-password">mot de passe oublié?</a>
+      </div>
+      <button type="submit" class="button">login</button>
+      <div>
+        <p>vous n'avez pas de compte ?</p>
+        <a href="#">créer un compte</a>
+      </div>
+    </form>
+  </div>
+</body>
+</html>   
